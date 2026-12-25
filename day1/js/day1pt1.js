@@ -1,9 +1,4 @@
 import fs from 'node:fs';
-import { format } from 'node:path';
-
-
-
-
 
 const answer = [];
 // read input first 
